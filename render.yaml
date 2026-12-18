@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: cms-servmode
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python server.py
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false        # đặt mật khẩu admin của bạn trong dashboard Render
+      - key: GH_TOKEN
+        sync: false        # GitHub token (Contents: Read/Write)
+      - key: GH_REPO
+        sync: false        # vd  hovancuong/cms-servmode
+      - key: GH_BRANCH
+        value: main
+      - key: GH_PATH
+        value: clients.json
+      - key: SERVMODE_SECRET
+        value: CMS_SERVMODE_shared_secret_v1_32b!

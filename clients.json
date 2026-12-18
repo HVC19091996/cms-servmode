@@ -1,0 +1,7 @@
+{
+  "_huong_dan": "Dung trang admin de bat/tat. 'enabled': true = cho phep may do dung Service Mode.",
+  "clients": {
+    "7842B3B4908AF6A1": { "name": "May Cuong", "enabled": true }
+  },
+  "default_when_unknown": { "enabled": false }
+}
