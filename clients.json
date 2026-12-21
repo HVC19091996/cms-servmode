@@ -20,6 +20,10 @@
     "05AF0C240769C53D": {
       "enabled": true,
       "name": "VF-KHANHNV31-L1"
+    },
+    "D56C1D5BAA72E4BC": {
+      "enabled": true,
+      "name": "DESKTOP-K18VO59"
     }
   },
   "default_when_unknown": {
