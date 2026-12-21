@@ -16,6 +16,10 @@
     "C99C1C71B721D0A1": {
       "enabled": true,
       "name": "VF-TRUONGNQ4-L1"
+    },
+    "05AF0C240769C53D": {
+      "enabled": true,
+      "name": "VF-KHANHNV31-L1"
     }
   },
   "default_when_unknown": {
