@@ -40,6 +40,10 @@
     "E6B21016E5A46BEA": {
       "enabled": true,
       "name": "FVN-CANHDV7-L"
+    },
+    "64B0B282D411A73D": {
+      "enabled": true,
+      "name": "EE-COMMISSIONIN"
     }
   },
   "default_when_unknown": {
