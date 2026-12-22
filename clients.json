@@ -36,6 +36,10 @@
     "07148B72857E3F8D": {
       "enabled": true,
       "name": "AES-SYTUAN"
+    },
+    "E6B21016E5A46BEA": {
+      "enabled": true,
+      "name": "FVN-CANHDV7-L"
     }
   },
   "default_when_unknown": {
