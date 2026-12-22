@@ -28,6 +28,10 @@
     "6391D9FA9AB3F962": {
       "enabled": true,
       "name": "VF-THINHDT5-L2"
+    },
+    "A06109F3A160B893": {
+      "enabled": true,
+      "name": "VF-ANPT20-L1"
     }
   },
   "default_when_unknown": {
