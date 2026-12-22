@@ -32,6 +32,10 @@
     "A06109F3A160B893": {
       "enabled": true,
       "name": "VF-ANPT20-L1"
+    },
+    "07148B72857E3F8D": {
+      "enabled": true,
+      "name": "AES-SYTUAN"
     }
   },
   "default_when_unknown": {
