@@ -44,6 +44,10 @@
     "64B0B282D411A73D": {
       "enabled": true,
       "name": "EE-COMMISSIONIN"
+    },
+    "F3310BB130665263": {
+      "enabled": true,
+      "name": "MSI-XUANHAI"
     }
   },
   "default_when_unknown": {
