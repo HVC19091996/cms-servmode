@@ -52,6 +52,10 @@
     "5C72A349DCF1CE6D": {
       "enabled": true,
       "name": "VF-HUUHD1-L6"
+    },
+    "5942CE3F74CBDB21": {
+      "enabled": true,
+      "name": "VF-VIETTQ22-L1"
     }
   },
   "default_when_unknown": {
