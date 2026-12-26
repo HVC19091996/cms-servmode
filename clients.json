@@ -56,6 +56,10 @@
     "5942CE3F74CBDB21": {
       "enabled": true,
       "name": "VF-VIETTQ22-L1"
+    },
+    "809CFF790000F79E": {
+      "enabled": true,
+      "name": "DESKTOP-6SD9UJP"
     }
   },
   "default_when_unknown": {
