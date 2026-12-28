@@ -64,6 +64,10 @@
     "043F2F40B1BBC96B": {
       "enabled": true,
       "name": "VF-MINHLC4-L2"
+    },
+    "6791959422A4721B": {
+      "enabled": true,
+      "name": "VF-SONNT234-L"
     }
   },
   "default_when_unknown": {
