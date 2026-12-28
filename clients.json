@@ -72,6 +72,10 @@
     "F64344E81303AB05": {
       "enabled": true,
       "name": "VF-KIENNV31-L1"
+    },
+    "0C5EFD229369F136": {
+      "enabled": true,
+      "name": "VF-TUANBM10-L1"
     }
   },
   "default_when_unknown": {
