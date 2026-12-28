@@ -68,6 +68,10 @@
     "6791959422A4721B": {
       "enabled": true,
       "name": "VF-SONNT234-L"
+    },
+    "F64344E81303AB05": {
+      "enabled": true,
+      "name": "VF-KIENNV31-L1"
     }
   },
   "default_when_unknown": {
