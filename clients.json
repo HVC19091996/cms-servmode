@@ -80,6 +80,10 @@
     "3FDE159BCDEAA00C": {
       "enabled": true,
       "name": "VF-HOANGBT8-L1"
+    },
+    "0D47F4B4FC9E80C2": {
+      "enabled": true,
+      "name": "VF-BINHHD2-L1"
     }
   },
   "default_when_unknown": {
